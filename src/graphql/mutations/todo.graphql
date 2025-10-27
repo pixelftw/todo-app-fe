@@ -1,0 +1,31 @@
+mutation AddTodo($title: String!) {
+  addTodo(title: $title) {
+    id
+    title
+    isCompleted
+  }
+}
+
+mutation MarkTodoDone($title: String!) {
+  addTodo(title: $title) {
+    id
+    title
+    isCompleted
+  }
+}
+
+mutation MarkTodoCompleted($markTodoCompletedId: ID!) {
+  markTodoCompleted(id: $markTodoCompletedId) {
+    id
+    title
+    isCompleted
+  }
+}
+
+mutation DeleteTodo($deleteTodoId: ID!) {
+  deleteTodo(id: $deleteTodoId) {
+    id
+    title
+    isCompleted
+  }
+}
